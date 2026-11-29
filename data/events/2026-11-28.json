@@ -1,0 +1,152 @@
+{
+  "events": [
+    {
+      "id": "f3777e8789ab",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 275 # Comments: 89",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "9e057ff461e0e8eb",
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+          "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 275 # Comments: 89",
+          "published_at": "2026-11-28T11:57:04Z",
+          "fetched_at": "2026-11-29T03:34:53.432989Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 4.95,
+      "personal_reason": "涉及关注实体：Hugging Face",
+      "inference": null
+    },
+    {
+      "id": "3577b2f9bea6",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 111 # Comments: 85",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "d87bcf42923b9447",
+          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 111 # Comments: 85",
+          "published_at": "2026-11-28T14:09:39Z",
+          "fetched_at": "2026-11-29T03:34:53.432989Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 4.95,
+      "personal_reason": "涉及关注实体：GitHub",
+      "inference": null
+    },
+    {
+      "id": "9a88ea9a1adc",
+      "title": "Audible removes download option for purchased audiobooks",
+      "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1170 # Comments: 448",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "a3231d2018a5a89c",
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1170 # Comments: 448",
+          "published_at": "2026-11-28T11:51:27Z",
+          "fetched_at": "2026-11-29T03:34:53.432989Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "6245b03978f7",
+      "title": "Physics Breakthrough Simulator",
+      "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 164 # Comments: 62",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "a9b4921b706963bd",
+          "title": "Physics Breakthrough Simulator",
+          "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 164 # Comments: 62",
+          "published_at": "2026-11-28T14:52:45Z",
+          "fetched_at": "2026-11-29T03:34:53.432989Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "b2465c0147a4",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 695 # Comments: 284",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "6f207b558e5cd830",
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 695 # Comments: 284",
+          "published_at": "2026-11-28T15:55:54Z",
+          "fetched_at": "2026-11-29T03:34:53.432989Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI"
+  ]
+}
