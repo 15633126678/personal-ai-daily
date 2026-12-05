@@ -1,0 +1,120 @@
+{
+  "events": [
+    {
+      "id": "b2f5bfa15b12",
+      "title": "The latest AI news we announced in November 2026",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "066e03ede63bb9db",
+          "title": "The latest AI news we announced in November 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+          "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+          "published_at": "2026-12-03T17:00:00Z",
+          "fetched_at": "2026-12-05T04:09:08.238851Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        },
+        {
+          "id": "bb373e0eaebeef6a",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+          "summary": "Mid-conversation instruction and tool changes preview",
+          "published_at": "2026-12-03T18:00:00Z",
+          "fetched_at": "2026-12-05T04:09:08.238851Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        },
+        {
+          "id": "1537365fa124e06d",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "summary": "",
+          "published_at": "2026-12-04T15:30:06Z",
+          "fetched_at": "2026-12-05T04:09:08.238851Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 2,
+      "importance": 3.7,
+      "credibility": 3.8499999999999996,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 8.55,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "e5ce22dcad3d",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "124f12be3a324d92",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "published_at": "2026-12-04T00:00:00Z",
+          "fetched_at": "2026-12-05T04:09:08.238851Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 3.0,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 7.2,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "66e3d7501a14",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "a36fc921f2bae658",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "summary": "",
+          "published_at": "2026-12-04T00:00:00Z",
+          "fetched_at": "2026-12-05T04:09:08.238851Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 2.7,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 6.9,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI"
+  ]
+}
