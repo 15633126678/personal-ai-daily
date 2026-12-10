@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "id": "4cc72f5b7639",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "53a0d415f4d1ed94",
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+          "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "published_at": "2026-12-08T17:00:00Z",
+          "fetched_at": "2026-12-10T11:09:36.952881Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        },
+        {
+          "id": "5488fc7b88e7d90e",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+          "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "published_at": "2026-12-08T17:00:00Z",
+          "fetched_at": "2026-12-10T11:09:36.952881Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        },
+        {
+          "id": "023c7463f4683279",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "summary": "",
+          "published_at": "2026-12-08T20:06:21Z",
+          "fetched_at": "2026-12-10T11:09:36.952881Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        },
+        {
+          "id": "a1c215b7c5ec4137",
+          "title": "How much water and electricity does AI use?",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+          "published_at": "2026-12-09T09:00:00Z",
+          "fetched_at": "2026-12-10T11:09:36.952881Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 3,
+      "importance": 4.2,
+      "credibility": 5.0,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 10.2,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "dcc450cd1aae",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "e6ff3b680adb99ba",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "published_at": "2026-12-08T18:00:00Z",
+          "fetched_at": "2026-12-10T11:09:36.952881Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 3.0,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 8.4,
+      "personal_reason": "涉及关注实体：OpenAI",
+      "inference": null
+    },
+    {
+      "id": "cf54e3b55272",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "ecf60f215af7e79e",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "summary": "",
+          "published_at": "2026-12-09T00:00:00Z",
+          "fetched_at": "2026-12-10T11:09:36.952881Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 2.7,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 6.9,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "dd39474c3cba",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 556 # Comments: 180",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "fbf69ace5d404393",
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta",
+          "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 556 # Comments: 180",
+          "published_at": "2026-12-09T14:59:58Z",
+          "fetched_at": "2026-12-10T11:09:36.952881Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI"
+  ]
+}
