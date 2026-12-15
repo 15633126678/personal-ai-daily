@@ -1,0 +1,537 @@
+{
+  "events": [
+    {
+      "id": "edd1289b8bf9",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "409e5201a59642f3",
+          "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+          "url": "https://openai.com/index/norad-tracks-santa-2026",
+          "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+          "published_at": "2026-12-14T20:00:00Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        },
+        {
+          "id": "2c67f8aa6c6ee784",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "summary": "",
+          "published_at": "2026-12-15T15:13:08Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 2,
+      "importance": 3.7,
+      "credibility": 4.0,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 9.9,
+      "personal_reason": "涉及关注实体：OpenAI",
+      "inference": null
+    },
+    {
+      "id": "ab1ca1a5e801",
+      "title": "3 things we learned from 60 million AI interactions",
+      "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "7d1334e0fbab1a74",
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "summary": "",
+          "published_at": "2026-12-15T00:00:00Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        },
+        {
+          "id": "5c2f0bdb125ce8ad",
+          "title": "3 things we learned from 60 million AI interactions",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+          "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+          "published_at": "2026-12-15T14:00:00Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        },
+        {
+          "id": "4ac9e619f9bcba60",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "summary": "",
+          "published_at": "2026-12-15T15:47:52Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 2,
+      "importance": 3.7,
+      "credibility": 3.8499999999999996,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 9.75,
+      "personal_reason": "涉及关注实体：Google",
+      "inference": null
+    },
+    {
+      "id": "e7e48b5d49d7",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "e9d518691d406d5a",
+          "title": "Is insurance the answer?",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+          "published_at": "2026-12-14T18:00:00Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        },
+        {
+          "id": "1ac783f54bdbd1c5",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "published_at": "2026-12-15T06:00:00Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        },
+        {
+          "id": "acae0096eb5eddf3",
+          "title": "How scientists really use AI, according to new data",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+          "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+          "published_at": "2026-12-15T15:00:00Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 2,
+      "importance": 3.7,
+      "credibility": 4.0,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 8.7,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "64d196a5f619",
+      "title": "Skydive",
+      "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1588 # Comments: 1359",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "42b843988016c2f4",
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1588 # Comments: 1359",
+          "published_at": "2026-12-14T19:02:44Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 4.95,
+      "personal_reason": "涉及关注实体：OpenAI",
+      "inference": null
+    },
+    {
+      "id": "a24a526e8c06",
+      "title": "Perplexity: The Browser in the Agent API",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 30 # Comments: 12",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "6c8eb8e8e4804424",
+          "title": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent",
+          "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 599 # Comments: 296",
+          "published_at": "2026-12-14T17:12:31Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "04b84efb792b6cfd",
+          "title": "Perplexity: The Browser in the Agent API",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+          "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api Comments URL: https://news.ycombinator.com/item?id=50905922 Points: 30 # Comments: 12",
+          "published_at": "2026-12-15T15:13:59Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "801b706392b3",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 390 # Comments: 173",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "98df89bbfb0d59bd",
+          "title": "I cut GTA Online loading times by 70% (2021)",
+          "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70",
+          "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 390 # Comments: 173",
+          "published_at": "2026-12-14T18:00:33Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "0c15f7ddb6b6",
+      "title": "No home",
+      "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 512 # Comments: 206",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "790b21bc04774dad",
+          "title": "No home",
+          "url": "https://ethanmarcotte.com/wrote/no-home",
+          "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 512 # Comments: 206",
+          "published_at": "2026-12-14T18:15:13Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "8dc1b9acac71",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 286 # Comments: 72",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "d8c1be82e1c36348",
+          "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 282 # Comments: 442",
+          "published_at": "2026-12-14T18:25:33Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "5dbd2885ec083faa",
+          "title": "I got hacked and now treat local security with more care",
+          "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
+          "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 389 # Comments: 174",
+          "published_at": "2026-12-14T19:14:50Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "59701a9f4c5d5b39",
+          "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+          "url": "https://github.com/ds-kimi/keytremor",
+          "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 428 # Comments: 138",
+          "published_at": "2026-12-14T20:43:21Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "e2cd56b58c663fbe",
+          "title": "Unauthorized access to the information system of France's Ministry of Finance",
+          "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
+          "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 286 # Comments: 72",
+          "published_at": "2026-12-14T21:12:33Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "d438dfea7426f21d",
+          "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+          "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/index.html Comments URL: https://news.ycombinator.com/item?id=50899093 Points: 141 # Comments: 126",
+          "published_at": "2026-12-15T00:05:28Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "9338ced18de7564f",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+          "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 804 # Comments: 379",
+          "published_at": "2026-12-15T00:41:50Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "c702d739bc0795ac",
+          "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+          "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery",
+          "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/ Comments URL: https://news.ycombinator.com/item?id=50903429 Points: 67 # Comments: 7",
+          "published_at": "2026-12-15T11:12:29Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "5c08aedee3c9f2b1",
+          "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+          "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+          "summary": "Article URL: https://twitter.com/ProtonVPN/status/2132843995231666445 Comments URL: https://news.ycombinator.com/item?id=50906352 Points: 10 # Comments: 2",
+          "published_at": "2026-12-15T15:46:38Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "32de0ffad3d3",
+      "title": "This Weight Does Not Spark Joy",
+      "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 22 # Comments: 1",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "eaf8169c7678228b",
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com?date=20261214",
+          "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 905 # Comments: 106",
+          "published_at": "2026-12-14T18:28:49Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "bbe9bb8ee3097a64",
+          "title": "This Weight Does Not Spark Joy",
+          "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy",
+          "summary": "Article URL: https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/ Comments URL: https://news.ycombinator.com/item?id=50905672 Points: 22 # Comments: 1",
+          "published_at": "2026-12-15T14:54:02Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "b73cc29748d3",
+      "title": "Technical Review at Oxide",
+      "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 466 # Comments: 153",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "9b5b05c222d4070d",
+          "title": "Technical Review at Oxide",
+          "url": "https://rfd.shared.oxide.computer/rfd/0801",
+          "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 466 # Comments: 153",
+          "published_at": "2026-12-14T19:25:33Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "fb9b302e711b",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "summary": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 184 # Comments: 92",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "62c3c0ecabe61fc5",
+          "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+          "url": "https://taggart-tech.com/edge",
+          "summary": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 184 # Comments: 92",
+          "published_at": "2026-12-15T01:44:10Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "0423a2211230",
+      "title": "Principles of Loop Engineering",
+      "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 326 # Comments: 200",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "9d7609bc50fad0ee",
+          "title": "Principles of Loop Engineering",
+          "url": "https://jonathannen.com/principles-of-loop-engineering",
+          "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 326 # Comments: 200",
+          "published_at": "2026-12-15T11:35:41Z",
+          "fetched_at": "2026-12-15T16:32:22.299266Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI"
+  ]
+}
