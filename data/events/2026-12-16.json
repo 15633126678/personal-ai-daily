@@ -1,0 +1,237 @@
+{
+  "events": [
+    {
+      "id": "99e4ceb9258a",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "4b2a57ae4f375a6c",
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+          "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+          "published_at": "2026-12-15T17:30:00Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        },
+        {
+          "id": "1d320f90d0c19346",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+          "published_at": "2026-12-16T00:00:00Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        },
+        {
+          "id": "d63f5eab9b1a67ee",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+          "published_at": "2026-12-16T00:00:00Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 2,
+      "importance": 3.7,
+      "credibility": 4.0,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 9.9,
+      "personal_reason": "涉及关注实体：OpenAI",
+      "inference": null
+    },
+    {
+      "id": "7db96ad84ca7",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "48a78baafcf21826",
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+          "published_at": "2026-12-15T18:00:00Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 3.0,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 8.4,
+      "personal_reason": "涉及关注实体：OpenAI",
+      "inference": null
+    },
+    {
+      "id": "23f12d683802",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "a video showing the flow launch film",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "9bfaf6f7aa16b602",
+          "title": "A more helpful creative agent in Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+          "summary": "a video showing the flow launch film",
+          "published_at": "2026-12-15T18:00:00Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "Google AI",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.95,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 2.8499999999999996,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 8.25,
+      "personal_reason": "涉及关注实体：Google",
+      "inference": null
+    },
+    {
+      "id": "e1d067060654",
+      "title": "Hugging Face Memo Series",
+      "summary": "Hugging Face Memo Series",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "adb5f2f2e0a6aa68",
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "summary": "",
+          "published_at": "2026-12-16T12:20:44Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 2.7,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 8.1,
+      "personal_reason": "涉及关注实体：Hugging Face",
+      "inference": null
+    },
+    {
+      "id": "f90e13603da8",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "69b0f9e3da4c2433",
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "published_at": "2026-12-15T18:00:00Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "OpenAI",
+          "category": "AI",
+          "language": "en",
+          "trust": 1.0,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 3.0,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 7.2,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "00ce0f36c541",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "cdbdf14565b5acb5",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+          "summary": "",
+          "published_at": "2026-12-15T18:00:53Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 2.7,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 6.9,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "296a018a5fe8",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "category": "AI",
+      "articles": [
+        {
+          "id": "1859e3c5f38ddc32",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "summary": "",
+          "published_at": "2026-12-16T00:00:00Z",
+          "fetched_at": "2026-12-17T03:06:07.982824Z",
+          "source": "Hugging Face",
+          "category": "AI",
+          "language": "en",
+          "trust": 0.9,
+          "discovery_only": false
+        }
+      ],
+      "source_count": 1,
+      "importance": 3.2,
+      "credibility": 2.7,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 6.9,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI",
+    "Hacker News"
+  ]
+}
