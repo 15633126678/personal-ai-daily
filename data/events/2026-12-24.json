@@ -1,0 +1,217 @@
+{
+  "events": [
+    {
+      "id": "79c3c30f132e",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "summary": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes there's a fun card with a fact you wouldn't expect. Built with MapLibre + Protomaps (thanks brandon!) and using it in many place in the app (including the packet ;) ) . Spent a good amount of time on the onboarding: if you have an iPhone, check out https://wikimile.com/i/eric . It uses an iOS App Clip, so you open your first card before downloading anything ( App Clips are underrated )! Android is an APK for now, Google Play is still reviewing it (I have google play testing if you prefer, just get into the waitlist). Now the fun part I did to get users: The iOS version got released the same week I was heading to Phuket for the EDC music festival. Figured people traveling there could be my first users, so I added a hidden festival mode that uses the same card and steps mechanism, but with the artists performing at the festival. I built a better map of the festival and threw in some hidden sid",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "9feddc2589d44325",
+          "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+          "url": "https://wikimile.com",
+          "summary": "Hey HN! I've been working for the past 2 months on Wikimile. It takes Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place! It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes there's a fun card with a fact you wouldn't expect. Built with MapLibre + Protomaps (thanks brandon!) and using it in many place in the app (including the packet ;) ) . Spent a good amount of time on the onboarding: if you have an iPhone, check out https://wikimile.com/i/eric . It uses an iOS App Clip, so you open your first card before downloading anything ( App Clips are underrated )! Android is an APK for now, Google Play is still reviewing it (I have google play testing if you prefer, just get into the waitlist). Now the fun part I did to get users: The iOS version got released the same week I was heading to Phuket for the EDC music festival. Figured people traveling there could be my first users, so I added a hidden festival mode that uses the same card and steps mechanism, but with the artists performing at the festival. I built a better map of the festival and threw in some hidden sid",
+          "published_at": "2026-12-24T07:51:17Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "9c6ce6c6d08d3880",
+          "title": "I built a live commentator for my kids' table hockey game",
+          "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey",
+          "summary": "Article URL: https://simedw.com/2026/12/23/tinyrink-ice-hockey/ Comments URL: https://news.ycombinator.com/item?id=51035762 Points: 105 # Comments: 18",
+          "published_at": "2026-12-24T10:33:33Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 4.95,
+      "personal_reason": "涉及关注实体：Google",
+      "inference": null
+    },
+    {
+      "id": "5c3abede60c8",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 130 # Comments: 51",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "d29433d530b5d139",
+          "title": "A surgery could help prosthetics feel like a natural extension of the body",
+          "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab",
+          "summary": "https://archive.ph/O9Qpw https://web.archive.org/web/20261223205211/https://www.statn... Comments URL: https://news.ycombinator.com/item?id=51031019 Points: 46 # Comments: 6",
+          "published_at": "2026-12-24T00:09:53Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "2a91a8a96000e5c5",
+          "title": "The IBM mainframe: How it runs and why it survives (2023)",
+          "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives",
+          "summary": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 130 # Comments: 51",
+          "published_at": "2026-12-24T03:58:11Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "02e68087ad26d7c8",
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "url": "https://mackgrenfell.com/berlin-wall",
+          "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 217 # Comments: 86",
+          "published_at": "2026-12-24T11:07:04Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "f75e3e1211f10764",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+          "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 696 # Comments: 1029",
+          "published_at": "2026-12-24T11:23:22Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "f7c6eb0df3ce8070",
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+          "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 427 # Comments: 207",
+          "published_at": "2026-12-24T15:42:51Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "a2d1ba249ad1",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 227 # Comments: 102",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "ad00791b3661951b",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour",
+          "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 227 # Comments: 102",
+          "published_at": "2026-12-24T10:20:46Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "d3f3741f5804",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1104 # Comments: 672",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "1a852b44ed3c6688",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1104 # Comments: 672",
+          "published_at": "2026-12-24T11:33:09Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "fb3e01ec4c07",
+      "title": "Tell HN: Merry Christmas",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "3796561b6c2b8055",
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half w12: 100000 F5 eighth w13: 100000 F5 eighth w14: 100000 F5 eighth w15: 100001 F5 quarter w16: 100000 F5 eighth w17: 011100 E5 eighth w18: 011101 E5 quarter w19: 011100 E5 eighth w20: 011000 D5 eighth w21: 011001 D5 quarter w22: 011100 E5 eighth w23: 011001 D5 quarter w24: 100110 G5 half w25: 001000 G4 eighth Santa Claus Is Coming to Town w26: 001000 G4 eighth w27: 011100 E5 eighth w28: 100000 F5 eighth w29: 100101 G5 quarter w30: 001100 A4 eighth w31: 001100 A4 eighth w32: 100000 F5 eighth w33: 100100 G5 eighth w34: 101001 A5 quarter w35: 010000 B4 eighth w36: 010000 B4 eighth w37: 100100 G5 eighth w38: 101000 A5 eighth w39: 101101 B5 quarter w40: 110010 C6 half w41: 010101 C5 quarter We Wish You a Merry Christmas w42: 100000 F5 eighth w43: 100000 F5 eighth w44: 100100 G5 eighth w45: 100000 F5 eighth w46: 011100 E5 eighth w47: 011001 D5 quarter w48: 011001 D5 quarter w49: 010101 C5 quarter w50: 100000 F5 eighth w51: 100000 F5 eighth w52: 100100 G5 eighth w53: 100000 F5 eighth w54: 011",
+          "published_at": "2026-12-24T15:58:26Z",
+          "fetched_at": "2026-12-25T02:55:58.398895Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI"
+  ]
+}
