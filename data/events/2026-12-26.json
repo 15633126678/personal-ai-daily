@@ -1,0 +1,233 @@
+{
+  "events": [
+    {
+      "id": "f9719362c9bc",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side. Comments URL: https://news.ycombinator.com/item?id=51061881 Points: 1328 # Comments: 963",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "37b579cc1b7064f4",
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece",
+          "summary": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 171 # Comments: 44",
+          "published_at": "2026-12-26T06:07:48Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "850f017321a76186",
+          "title": "London's facial recognition cameras blur the lines between security and privacy",
+          "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+          "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 131 # Comments: 152",
+          "published_at": "2026-12-26T11:10:31Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "b38a15a16707c3a0",
+          "title": "The bitter lesson of biology: Compute doesn’t always win",
+          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 273 # Comments: 321",
+          "published_at": "2026-12-26T14:51:39Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "2c6f32e3c15f4e15",
+          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "url": "https://news.ycombinator.com/item?id=51061881",
+          "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side. Comments URL: https://news.ycombinator.com/item?id=51061881 Points: 1328 # Comments: 963",
+          "published_at": "2026-12-26T15:10:46Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "62437e54bef7489e",
+          "title": "If using Opus 5.6, check your projects and skills with a different provider",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+          "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 533 # Comments: 276",
+          "published_at": "2026-12-26T15:33:02Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "8e4643cd01b0",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 185 # Comments: 197",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "3513924f48a7fbcf",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 185 # Comments: 197",
+          "published_at": "2026-12-26T06:21:09Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "85bd2dfa86e8",
+      "title": "Moonotype: A font that runs Lua",
+      "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 81 # Comments: 16",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "1dc971786ecff232",
+          "title": "Moonotype: A font that runs Lua",
+          "url": "https://moonotype.jross.dev",
+          "summary": "Article URL: https://moonotype.jross.dev/ Comments URL: https://news.ycombinator.com/item?id=51058779 Points: 81 # Comments: 16",
+          "published_at": "2026-12-26T08:22:22Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "e0f776aaa462",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 229 # Comments: 64",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "9abedb5b65c50227",
+          "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+          "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+          "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 229 # Comments: 64",
+          "published_at": "2026-12-26T10:26:18Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "5a0ed58a43f9",
+      "title": "Logic Theorist",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 92 # Comments: 5",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "419e6e0f81e5eea1",
+          "title": "Logic Theorist",
+          "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+          "summary": "Article URL: https://en.wikipedia.org/wiki/Logic_Theorist Comments URL: https://news.ycombinator.com/item?id=51059688 Points: 92 # Comments: 5",
+          "published_at": "2026-12-26T10:52:03Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "56c4aa46575b",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 323 # Comments: 170",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "3900cd9684a2a4f1",
+          "title": "Simpler, Faster, Alternative to Nix",
+          "url": "https://namios.dev",
+          "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 323 # Comments: 170",
+          "published_at": "2026-12-26T13:08:10Z",
+          "fetched_at": "2026-12-27T02:21:33.371158Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI"
+  ]
+}
