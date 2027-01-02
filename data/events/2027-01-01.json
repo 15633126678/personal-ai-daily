@@ -1,0 +1,107 @@
+{
+  "events": [
+    {
+      "id": "c4a249ccf60e",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 319 # Comments: 294",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "6a90bb96143feea7",
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies if and when the bubble pops. With all of that in mind, what tools and models are you using to avoid vendor lock in? Comments URL: https://news.ycombinator.com/item?id=51147014 Points: 319 # Comments: 294",
+          "published_at": "2027-01-01T14:12:19Z",
+          "fetched_at": "2027-01-02T03:12:17.713963Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        },
+        {
+          "id": "b782941887db3234",
+          "title": "What if the bottleneck is software demand, not supply?",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+          "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 499 # Comments: 467",
+          "published_at": "2027-01-01T15:43:02Z",
+          "fetched_at": "2027-01-02T03:12:17.713963Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 1.2,
+      "total_score": 4.95,
+      "personal_reason": "涉及关注实体：Anthropic",
+      "inference": null
+    },
+    {
+      "id": "a86e192eeba5",
+      "title": "Public Domain Day 2027 in Literature",
+      "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 177 # Comments: 33",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "8d989773f2102555",
+          "title": "Public Domain Day 2027 in Literature",
+          "url": "https://standardebooks.org/blog/public-domain-day-2027",
+          "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 177 # Comments: 33",
+          "published_at": "2027-01-01T15:09:29Z",
+          "fetched_at": "2027-01-02T03:12:17.713963Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    },
+    {
+      "id": "97168dc39329",
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 306 # Comments: 193",
+      "category": "科技商业",
+      "articles": [
+        {
+          "id": "30668cdc019b95d1",
+          "title": "The frustrations of Show HN in the AI age",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 306 # Comments: 193",
+          "published_at": "2027-01-01T15:42:20Z",
+          "fetched_at": "2027-01-02T03:12:17.713963Z",
+          "source": "Hacker News",
+          "category": "科技商业",
+          "language": "en",
+          "trust": 0.55,
+          "discovery_only": true
+        }
+      ],
+      "source_count": 1,
+      "importance": 2.6,
+      "credibility": 1.6500000000000001,
+      "novelty": 1.0,
+      "personal_relevance": 0.0,
+      "total_score": 3.75,
+      "personal_reason": "与当前画像没有直接匹配，因公共影响入选",
+      "inference": null
+    }
+  ],
+  "failed_sources": [
+    "Microsoft AI"
+  ]
+}
